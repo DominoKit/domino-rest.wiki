@@ -9,7 +9,7 @@
   * [[Service path]]
   * [[Query parameters]]
   * [[Request body]]
-  * [[Produces & Consumes]]
+  * [[Produces and Consumes]]
   * [[Success codes]]
   * [[Timeout and maximum retries]]
   * [[Custom request URL]]
