@@ -1,0 +1,21 @@
+* [[Home]]
+* [[Quick start]]
+* [[Sharing clients]]
+* [[Configuration]]
+  * [[Service root]]
+  * [[Resource root]]
+  * [[Http methods]]
+  * [[Service method path mapping]]
+  * [[Service path]]
+  * [[Query parameters]]
+  * [[Request body]]
+  * [[Produces & Consumes]]
+  * [[Success codes]]
+  * [[Timeout and maximum retries]]
+  * [[Custom request URL]]
+  * [[Global interceptors]]
+  * [[Default failed response handler]]
+  * [[Interface inheritance]]
+
+
+
