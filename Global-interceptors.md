@@ -17,7 +17,7 @@ public class TokenInterceptor implements RequestInterceptor {
 }
 ```
 
-The request interceptors are blocking which allows us to do some other rest calls or async operation and only send the request after all interceptors calls the `complet`e method of the `contextWait` received in the argument.
+The request interceptors are blocking which allows us to do some other rest calls or async operation and only send the request after all interceptors calls the `complete` method of the `contextWait` received in the argument.
 
 ##### Response
 
