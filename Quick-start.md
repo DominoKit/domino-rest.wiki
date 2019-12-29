@@ -1,6 +1,6 @@
 # Quick start
 
-Adding domino-rest to your GWT project is quit simple, just follow these steps to get started with using domino-rest : 
+Adding domino-rest to your GWT project is quite simple, just follow these steps to get started with using domino-rest : 
 
 1. ##### Add the maven dependency
 
