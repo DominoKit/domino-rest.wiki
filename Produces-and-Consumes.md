@@ -1,7 +1,7 @@
 # Produces and Consumes
 
 Domino-rest use JaxRs `@Produces` and `@Consumes` and By default all service methods are mapped to produce or consume `MediaType.APPLICATION_JSON` which is omitted, since the default serialization/deserialization in domino-rest is JSON, 
-and using any other format will require writing custom serializer/deserializers using `@Writer` and `@Reader` annotations :
+domino-rest supports both JSON and plain text by default but for using any other format will require writing custom (de)serializers using `RequestWriter`/`ResponseReader`
 
 - ##### Writer
 
@@ -39,6 +39,15 @@ public interface MoviesService {
     @Writer(MovieXmlWriter.class)
     void updateMovie(@RequestBody Movie movie);
 }
+```
+
+if we want to avoid the `@Writer` annotation on the JAX-RS resource method we can define the writer externally using the `CustomMapper` class like the following : 
+
+```java
+CustomMapper.matcher(meta -> MoviesService.class.equals(meta.getServiceClass())
+                && MediaType.APPLICATION_ATOM_XML.equals(meta.getConsume())
+                && Movie.class.equals(meta.getRequestClass()))
+                .writer(() -> new XmlMovieWriter());
 ```
 
 - ##### Reader
@@ -79,4 +88,13 @@ public interface MoviesService {
     @Writer(MovieXmlWriter.class)
     void updateMovie(@RequestBody Movie movie);
 }
+```
+
+if we want to avoid the `@Reader` annotation on the JAX-RS resource method we can define the writer externally using the `CustomMapper` class like the following : 
+
+```java
+CustomMapper.matcher(meta -> MoviesService.class.equals(meta.getServiceClass())
+                && MediaType.APPLICATION_ATOM_XML.equals(meta.getConsume())
+                && Movie.class.equals(meta.getResponseClass()))
+                .reader(() -> new XmlMovieReader());
 ```
