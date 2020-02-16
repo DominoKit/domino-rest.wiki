@@ -1,0 +1,1 @@
+## Locating resource classes
