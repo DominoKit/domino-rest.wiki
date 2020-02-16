@@ -94,7 +94,7 @@ if we want to avoid the `@Reader` annotation on the JAX-RS resource method we ca
 
 ```java
 CustomMapper.matcher(meta -> MoviesService.class.equals(meta.getServiceClass())
-                && MediaType.APPLICATION_ATOM_XML.equals(meta.getConsume())
+                && MediaType.APPLICATION_ATOM_XML.equals(meta.getProduce())
                 && Movie.class.equals(meta.getResponseClass()))
                 .reader(() -> new XmlMovieReader());
 ```
