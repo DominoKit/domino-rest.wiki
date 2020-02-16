@@ -10,6 +10,7 @@
   * [[Service path]]
   * [[Query parameters]]
   * [[Request body]]
+  * [[Request and Response mapping]]
   * [[Produces and Consumes]]
   * [[Success codes]]
   * [[Timeout and maximum retries]]
