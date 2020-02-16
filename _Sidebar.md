@@ -9,6 +9,7 @@
   * [[Service method path mapping]]
   * [[Service path]]
   * [[Query parameters]]
+  * [[Path parameters]]
   * [[Request body]]
   * [[Request and Response mapping]]
   * [[Produces and Consumes]]
