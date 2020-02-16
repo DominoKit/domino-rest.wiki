@@ -8,4 +8,4 @@ the JSON mapping will be applied only if the MediaType is of json type.
 
 also if the MediaType is plain text type, domino-rest will use the string representation of body and response instead of JSON.
 
-for other MediaTypes please check the *Reader/Writer* section of this wiki.
+for other MediaTypes please check the **Produces and Consumes** section of this wiki.
