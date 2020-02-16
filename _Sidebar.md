@@ -10,6 +10,7 @@
   * [[Service path]]
   * [[Query parameters]]
   * [[Path parameters]]
+  * [[Header parameters]]
   * [[Request body]]
   * [[Request and Response mapping]]
   * [[Produces and Consumes]]
