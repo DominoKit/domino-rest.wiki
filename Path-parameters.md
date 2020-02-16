@@ -1,4 +1,4 @@
-#Path parameters
+# Path parameters
 
 Domino-rest can map method argument to path variable using the `@PathParam` annotation.
 
