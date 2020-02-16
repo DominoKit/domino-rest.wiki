@@ -2,6 +2,7 @@
 * [[Quick start]]
 * [[Sharing clients]]
 * [[Configuration]]
+  * [[Locating resource classes]]
   * [[Service root]]
   * [[Resource root]]
   * [[Http methods]]
