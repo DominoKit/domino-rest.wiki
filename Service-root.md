@@ -27,7 +27,7 @@ public interface MoviesService {
 
     @Path("movies/:movieName")
     @GET
-    Movie getMovieByName(String movieName);
+    Movie getMovieByName(@PathParam("movieName) String movieName);
 
     @Path("movies")
     @GET
@@ -35,7 +35,7 @@ public interface MoviesService {
 
     @Path("movies/:name")
     @PUT
-    void updateMovie(@RequestBody Movie movie);
+    void updateMovie(@BeanParam @RequestBody Movie movie);
 }
 ```
 
@@ -73,7 +73,7 @@ public interface MoviesService {
 
     @Path("library/movies/:movieName")
     @GET
-    Movie getMovieByName(String movieName);
+    Movie getMovieByName(@PathParam("movieName") String movieName);
 
     @Path("library/movies")
     @GET
@@ -81,7 +81,7 @@ public interface MoviesService {
 
     @Path("library/movies/:name")
     @PUT
-    void updateMovie(@RequestBody Movie movie);
+    void updateMovie(@BeanParam @RequestBody Movie movie);
 }
 ```
 We can define it like this
@@ -93,7 +93,7 @@ public interface MoviesService {
 
     @Path("movies/:movieName")
     @GET
-    Movie getMovieByName(String movieName);
+    Movie getMovieByName(@PathParam("movieName") String movieName);
 
     @Path("movies")
     @GET
@@ -101,7 +101,7 @@ public interface MoviesService {
 
     @Path("movies/:name")
     @PUT
-    void updateMovie(@RequestBody Movie movie);
+    void updateMovie(@BeanParam @RequestBody Movie movie);
 }
 ```
 
