@@ -8,7 +8,7 @@ public interface MoviesService {
 
     @Path("library/movies/:movieName")
     @GET
-    Movie getMovieByName(String movieName);
+    Movie getMovieByName(@PathParam("movieName") String movieName);
 
     @Path("library/movies")
     @GET
@@ -17,7 +17,7 @@ public interface MoviesService {
     @Path("library/movies/:name")
     @PUT
     @SuccessCodes({200})
-    void updateMovie(@RequestBody Movie movie);
+    void updateMovie(@beanParam @RequestBody Movie movie);
 }
 ```
 
