@@ -55,6 +55,7 @@ A pojo used in the service definition as a response or request needs to be annot
 @JSONMapper
 public class Movie {
 
+    @PathParam("name")
     private String name;
     private int rating;
     private String bio;
@@ -74,7 +75,7 @@ public interface MoviesService {
 
     @Path("library/movies/:movieName")
     @GET
-    Movie getMovieByName(String movieName);
+    Movie getMovieByName(@PathParam("movieName") String movieName);
 
     @Path("library/movies")
     @GET
@@ -82,7 +83,7 @@ public interface MoviesService {
 
     @Path("library/movies/:name")
     @PUT
-    void updateMovie(@RequestBody Movie movie);
+    void updateMovie(@BeanParam @RequestBody Movie movie);
 }
 ```
 
