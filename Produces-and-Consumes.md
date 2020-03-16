@@ -27,7 +27,7 @@ public interface MoviesService {
 
     @Path("library/movies/:movieName")
     @GET
-    Movie getMovieByName(String movieName);
+    Movie getMovieByName(@PathParam("movieName") String movieName);
 
     @Path("library/movies")
     @GET
@@ -37,7 +37,7 @@ public interface MoviesService {
     @PUT
     @Consumes(MediaType.APPLICATION_XML)
     @Writer(MovieXmlWriter.class)
-    void updateMovie(@RequestBody Movie movie);
+    void updateMovie(@BeanParam @RequestBody Movie movie);
 }
 ```
 
@@ -76,7 +76,7 @@ public interface MoviesService {
     @GET
     @Produce(MediaType.APPLICATION_XML)
     @Reader(XmlMovieReader.class)
-    Movie getMovieByName(String movieName);
+    Movie getMovieByName(@PathParam("movieName") String movieName);
 
     @Path("library/movies")
     @GET
@@ -86,7 +86,7 @@ public interface MoviesService {
     @PUT
     @Consumes(MediaType.APPLICATION_XML)
     @Writer(MovieXmlWriter.class)
-    void updateMovie(@RequestBody Movie movie);
+    void updateMovie(@BeanParam @RequestBody Movie movie);
 }
 ```
 
