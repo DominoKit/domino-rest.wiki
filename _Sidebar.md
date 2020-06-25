@@ -11,6 +11,7 @@
   * [[Query parameters]]
   * [[Path parameters]]
   * [[Header parameters]]
+  * [[Date format]]
   * [[Request body]]
   * [[Request and Response mapping]]
   * [[Produces and Consumes]]
