@@ -17,6 +17,7 @@
   * [[Produces and Consumes]]
   * [[Success codes]]
   * [[Timeout and maximum retries]]
+  * [[With credentials]]
   * [[Custom request URL]]
   * [[Global interceptors]]
   * [[Default failed response handler]]
