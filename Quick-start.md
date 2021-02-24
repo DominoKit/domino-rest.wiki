@@ -4,24 +4,65 @@ Adding domino-rest to your GWT project is quite simple, just follow these steps 
 
 1. ##### Add the maven dependency
 
+* **GWT 2.8.2 Snapshot**
+
 ```xml
 <!-- Lib dependency-->
 <dependency>
   <groupId>org.dominokit</groupId>
   <artifactId>domino-rest-gwt</artifactId>
-  <version>1.0-rc.4-SNAPSHOT</version>
+  <version>1.0-alpha-gwt2.8.2-SNAPSHOT</version>
 </dependency>
 
 <!-- Annotation processor dependency-->
 <dependency>
     <groupId>org.dominokit</groupId>
     <artifactId>domino-rest-apt</artifactId>
-    <version>1.0-rc.4-SNAPSHOT</version>
+    <version>1.0-alpha-gwt2.8.2-SNAPSHOT</version>
     <scope>provided</scope>
 </dependency>
 ```
 
-> to use the snapshot version you will need to add the snapshots repositories to your maven setting.xml or to your project pom repositories section.
+* **GWT 2.9.0 Development snapshot**
+
+```xml
+<!-- Lib dependency-->
+<dependency>
+  <groupId>org.dominokit</groupId>
+  <artifactId>domino-rest-client</artifactId>
+  <version>1.0.0-beta-2-SNAPSHOT</version>
+</dependency>
+
+<!-- Annotation processor dependency-->
+<dependency>
+    <groupId>org.dominokit</groupId>
+    <artifactId>domino-rest-processor</artifactId>
+    <version>1.0.0-beta-2-SNAPSHOT</version>
+    <scope>provided</scope>
+</dependency>
+```
+
+* **GWT 2.9.0 release**
+
+```xml
+<!-- Lib dependency-->
+<dependency>
+  <groupId>org.dominokit</groupId>
+  <artifactId>domino-rest-client</artifactId>
+  <version>1.0.0-beta-2</version>
+</dependency>
+
+<!-- Annotation processor dependency-->
+<dependency>
+    <groupId>org.dominokit</groupId>
+    <artifactId>domino-rest-processor</artifactId>
+    <version>1.0.0-beta-2</version>
+    <scope>provided</scope>
+</dependency>
+```
+
+
+> to use the snapshot version you will need to add the snapshot repositories to your maven setting.xml or to your project pom repositories section.
 
 ```xml
 <repository>
@@ -37,9 +78,18 @@ Adding domino-rest to your GWT project is quite simple, just follow these steps 
 
 2. ##### Add the GWT inherits directive
 
+* GWT 2.8.2
+
 ```xml
 <inherits name="org.dominokit.domino.rest.GwtRest"/>
 ```
+* GWT 2.9.0
+
+```xml
+<inherits name="org.dominokit.rest.Rest"/>
+```
+
+> When migrating from GWT 2.8.2 version to GWT 2.9.0 version domino-rest imports that starts with `import org.dominokit.domino.*` now changed to be `import org.dominokit.*` the part `.domino` is removed.
 
 3. ##### In your application entry point initialize domino-rest context : 
 
@@ -49,7 +99,7 @@ DominoRestConfig.initDefaults();
 
 4. ##### Write a pojo
 
-A pojo used in the service definition as a response or request needs to be annotated with `@JSONMapper` in order to generate the JSON mappers for it, we will see later how we can customize this.
+A POJO used in the service definition as a response or request needs to be annotated with `@JSONMapper` in order to generate the JSON mappers for it, we will see later how we can customize this.
 
 ```java
 @JSONMapper
