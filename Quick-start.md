@@ -23,25 +23,6 @@ Adding domino-rest to your GWT project is quite simple, just follow these steps 
 </dependency>
 ```
 
-* **GWT 2.9.0 Development snapshot**
-
-```xml
-<!-- Lib dependency-->
-<dependency>
-  <groupId>org.dominokit</groupId>
-  <artifactId>domino-rest-client</artifactId>
-  <version>1.0.0-beta-2-SNAPSHOT</version>
-</dependency>
-
-<!-- Annotation processor dependency-->
-<dependency>
-    <groupId>org.dominokit</groupId>
-    <artifactId>domino-rest-processor</artifactId>
-    <version>1.0.0-beta-2-SNAPSHOT</version>
-    <scope>provided</scope>
-</dependency>
-```
-
 * **GWT 2.9.0 release**
 
 ```xml
@@ -49,18 +30,36 @@ Adding domino-rest to your GWT project is quite simple, just follow these steps 
 <dependency>
   <groupId>org.dominokit</groupId>
   <artifactId>domino-rest-client</artifactId>
-  <version>1.0.0-beta-2</version>
+  <version>1.0.0-RC1</version>
 </dependency>
 
 <!-- Annotation processor dependency-->
 <dependency>
     <groupId>org.dominokit</groupId>
     <artifactId>domino-rest-processor</artifactId>
-    <version>1.0.0-beta-2</version>
+    <version>1.0.0-RC1</version>
     <scope>provided</scope>
 </dependency>
 ```
 
+* **GWT 2.9.0 Development snapshot**
+
+```xml
+<!-- Lib dependency-->
+<dependency>
+  <groupId>org.dominokit</groupId>
+  <artifactId>domino-rest-client</artifactId>
+  <version>HEAD-SNAPSHOT</version>
+</dependency>
+
+<!-- Annotation processor dependency-->
+<dependency>
+    <groupId>org.dominokit</groupId>
+    <artifactId>domino-rest-processor</artifactId>
+    <version>HEAD-SNAPSHOT</version>
+    <scope>provided</scope>
+</dependency>
+```
 
 > to use the snapshot version you will need to add the snapshot repositories to your maven setting.xml or to your project pom repositories section.
 
