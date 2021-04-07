@@ -30,14 +30,14 @@ Adding domino-rest to your GWT project is quite simple, just follow these steps 
 <dependency>
   <groupId>org.dominokit</groupId>
   <artifactId>domino-rest-client</artifactId>
-  <version>1.0.0-RC1</version>
+  <version>1.0.0-RC2</version>
 </dependency>
 
 <!-- Annotation processor dependency-->
 <dependency>
     <groupId>org.dominokit</groupId>
     <artifactId>domino-rest-processor</artifactId>
-    <version>1.0.0-RC1</version>
+    <version>1.0.0-RC2</version>
     <scope>provided</scope>
 </dependency>
 ```
