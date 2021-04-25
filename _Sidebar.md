@@ -22,6 +22,7 @@
   * [[Global interceptors]]
   * [[Default failed response handler]]
   * [[Interface inheritance]]
+  * [[Multipart form data]]
 
 
 
